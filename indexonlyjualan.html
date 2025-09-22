@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Online</title>
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    body { background: #f8f8f8; color: #333; }
+
+    /* Navbar */
+    nav {
+      background: #ff5722;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav .logo {
+      font-size: 24px; font-weight: bold;
+    }
+    nav .search {
+      flex: 1;
+      margin: 0 20px;
+    }
+    nav .search input {
+      width: 100%; padding: 8px 12px;
+      border-radius: 5px; border: none;
+    }
+    nav .cart {
+      font-size: 18px; cursor: pointer;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: url("welcomeanime.png") no-repeat center/cover;
+      height: 300px;
+      display: flex; justify-content: center; align-items: center;
+      color: white; text-align: center;
+    }
+    .hero h1 {
+      background: rgba(0,0,0,0.5);
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+
+    /* Kategori */
+    .kategori {
+      display: flex; justify-content: space-around;
+      background: white;
+      padding: 20px; margin: 20px auto;
+      border-radius: 10px;
+      max-width: 1000px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .kategori div {
+      text-align: center;
+      cursor: pointer;
+    }
+    .kategori div img {
+      width: 60px; height: 60px; margin-bottom: 10px;
+    }
+
+    /* Produk */
+    .produk {
+      max-width: 1100px; margin: 30px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+    .card img {
+      width: 100%; height: 200px; object-fit: cover;
+    }
+    .card .info {
+      padding: 15px;
+    }
+    .card .info h3 {
+      font-size: 18px; margin-bottom: 10px;
+    }
+    .card .info p {
+      color: #ff5722; font-weight: bold; margin-bottom: 10px;
+    }
+    .card button {
+      padding: 10px; width: 100%;
+      border: none; background: #ff5722;
+      color: white; font-size: 16px;
+      border-radius: 5px; cursor: pointer;
+      transition: 0.3s;
+    }
+    .card button:hover {
+      background: #e64a19;
+    }
+
+    /* Footer */
+    footer {
+      background: #222; color: white;
+      text-align: center; padding: 20px; margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">🛒 STORE</div>
+    <div class="search">
+      <input type="text" placeholder="Cari produk...">
+    </div>
+    <div class="cart">🛍️ Keranjang</div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <div class="hero">
+    <h1>GHANI_STORE🛒</h1>
+  </div>
+
+  <!-- Kategori -->
+  <div class="kategori">
+    <div>
+      <img src="fasion.png" alt="Fashion">
+      <p>Fashion</p>
+    </div>
+    <div>
+      <img src="elektronik.png" alt="Elektronik">
+      <p>Elektronik</p>
+    </div>
+    <div>
+      <img src="food.png" alt="Makanan">
+      <p>Makanan</p>
+    </div>
+    <div>
+      <img src="rumahtangga.png" alt="Rumah Tangga">
+      <p>Rumah Tangga</p>
+    </div>
+  </div>
+
+  <!-- Produk -->
+  <div class="produk">
+    <div class="card">
+      <img src="sepatusport.png" alt="Produk 1">
+      <div class="info">
+        <h3>Sepatu Sport</h3>
+        <p>Rp 250.000</p>
+        <button>Beli</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="iphone17pro.png" alt="Produk 2">
+      <div class="info">
+        <h3>Iphone Pro 1TB</h3>
+        <p>Rp 24.600.000</p>
+        <button>Beli</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="fotohudi.png" alt="Produk 3">
+      <div class="info">
+        <h3>Hoodie</h3>
+        <p>Rp 50.000</p>
+        <button>Beli</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="headset.png" alt="Produk 4">
+      <div class="info">
+        <h3>Headphone ROG</h3>
+        <p>Rp 900.000</p>
+        <button>Beli</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 TokoKeren | Dibuat dengan ❤️ | Inspirasi Shopee</p>
+  </footer>
+
+</body>
+</html>
